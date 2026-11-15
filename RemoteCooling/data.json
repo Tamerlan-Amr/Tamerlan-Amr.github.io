@@ -1,0 +1,311 @@
+{
+  "name": "Tamerlan Amirchanov",
+  "email": "t.amirchanova@gmail.com",
+  "availability": "ab sofort",
+  "languages": [
+    {
+      "name": "Deutsch",
+      "level": "Muttersprache / verhandlungssicher",
+      "room_level": "Muttersprache"
+    },
+    {
+      "name": "Englisch",
+      "level": "Sehr gut; verhandlungssicher im Berufsalltag",
+      "room_level": "Sehr gut"
+    },
+    {
+      "name": "Russisch",
+      "level": "Sehr gut",
+      "room_level": "Sehr gut"
+    },
+    {
+      "name": "Japanisch",
+      "level": "Anfänger",
+      "room_level": "Anfänger"
+    }
+  ],
+  "updated": "2026-11-15",
+  "content": {
+    "eyebrow": "BEWERBUNG · REMOTE COOLING EXPERT · SCHWEITZER",
+    "monitor_eyebrow": "SCHWEITZER · REMOTE COOLING",
+    "headline": [
+      "Anlagen überwachen.",
+      "Störungen früh erkennen.",
+      "Service aus der Ferne unterstützen."
+    ],
+    "intro": "Ich bringe Erfahrung im 24/7-Anlagenmonitoring, in der Fernanalyse von Störungen und im internationalen Service mit. Damit möchte ich das digitale Service-Center von Schweitzer in Hildesheim unterstützen.",
+    "availability": "Ab sofort verfügbar",
+    "today_title": "Vom Anlagenmonitoring zur digitalen Kältetechnik",
+    "today_text": [
+      "Bei WegscheidEntrenco habe ich Betriebsdaten von Blockheizkraftwerken ausgewertet, Störungen eingegrenzt und Wartungs- und Reparaturarbeiten dokumentiert.",
+      "Bei Schweitzer möchte ich diese Arbeitsweise auf Kälteanlagen übertragen. Aus meiner Weiterbildung bringe ich Kenntnisse in APIs, Datenaufbereitung, Monitoring und Alerting für automatisierte Workflows mit."
+    ],
+    "strengths": [
+      {
+        "group": "technik",
+        "title": "Betriebsdaten und Fernanalyse",
+        "text": "Leistungsparameter überwacht, Auffälligkeiten eingegrenzt und an der Behebung technischer Störungen mitgewirkt."
+      },
+      {
+        "group": "zusammenarbeit",
+        "title": "Abstimmung im Service",
+        "text": "Mit technischer Leitung, Projektmanagement und Kunden abgestimmt. Das Service-Team Asien eingearbeitet und geschult."
+      },
+      {
+        "group": "prozesse",
+        "title": "Service dokumentieren",
+        "text": "Wartungs- und Reparaturarbeiten dokumentiert und technische Daten im ERP aufbereitet."
+      }
+    ],
+    "contact_title": "Sprechen wir über den digitalen Kälteservice.",
+    "contact_text": "Ich wohne in Nordstemmen und kann in Hildesheim ab sofort starten. Ich freue mich darauf, euch persönlich kennenzulernen.",
+    "meta_description": "Tamerlan Amirchanov · Bewerbung als Remote Cooling Expert bei Schweitzer in Hildesheim",
+    "poster_title": "Kühlung im Blick",
+    "room_name": "Remote Cooling bei Schweitzer",
+    "room_hud": [
+      {
+        "title": "Mein Arbeitszimmer für Schweitzer",
+        "text": "Bewerbung als Remote Cooling Expert in Hildesheim."
+      },
+      {
+        "title": "Monitoring und technischer Service",
+        "text": "Betriebsdaten auswerten, Störungen eingrenzen und Maßnahmen abstimmen."
+      },
+      {
+        "title": "Mein beruflicher Weg",
+        "text": "Vom Logistikstudium und der Reserveteilwirtschaft zum internationalen Anlagenservice."
+      },
+      {
+        "title": "Studium und Weiterbildung",
+        "text": "Logistik- und Informationsmanagement, ergänzt durch digitale Workflows und Alerting."
+      },
+      {
+        "title": "Beiträge aus der Praxis",
+        "text": "Anlagen überwacht, Inbetriebnahmen begleitet und Serviceteams geschult."
+      },
+      {
+        "title": "Kenntnisse für den digitalen Service",
+        "text": "Fernanalyse, technische Dokumentation, ERP und englische Fachkommunikation."
+      },
+      {
+        "title": "Kontakt",
+        "text": "Ab sofort verfügbar für den Standort Hildesheim."
+      }
+    ],
+    "media_credit": "Fensterbild: KI-generierte Illustration einer Kühlmöbelzeile im Lebensmitteleinzelhandel. Poster „Kühlung im Blick“: Gestaltung für die persönliche Bewerbung von Tamerlan Amirchanov.",
+    "media_sources": [
+      {
+        "label": "Schweitzer · Kälteanlagen im Einzelhandel",
+        "url": "https://www.schweitzergroup.com/de/schweitzer-kuehlung/kaelteanlagen/"
+      }
+    ]
+  },
+  "metrics": [
+    {
+      "value": 24,
+      "display_value": "24/7",
+      "suffix": "",
+      "label": "Internationaler Anlagenservice",
+      "note": "Fernüberwachung von Blockheizkraftwerken im Team",
+      "bullets": [
+        "Leistungsparameter ausgewertet",
+        "Technische Störungen eingegrenzt"
+      ]
+    },
+    {
+      "value": 500,
+      "suffix": " UE",
+      "label": "KI-Weiterbildung",
+      "note": "Modul 4 · KI-Agenten & Workflows",
+      "bullets": [
+        "APIs und Datenaufbereitung",
+        "Workflows testen und dokumentieren"
+      ]
+    },
+    {
+      "value": 6,
+      "suffix": " Länder",
+      "label": "Internationale Zusammenarbeit",
+      "note": "DACH, UK, Indien & Japan",
+      "bullets": [
+        "DACH vor Ort; UK, Indien & Japan remote",
+        "Fachkommunikation auf Englisch"
+      ]
+    }
+  ],
+  "timeline": [
+    {
+      "start": "2026-08",
+      "end": "2026-10",
+      "organization": "Syntax Institut",
+      "title": "Weiterbildung Künstliche Intelligenz",
+      "role": "Modul 4 · KI-Agenten & Workflows",
+      "text": "500 Unterrichtseinheiten.",
+      "room_bullets": [
+        "APIs & digitale Workflows",
+        "Testing & Dokumentation"
+      ],
+      "bullets": [
+        "Modul 4: KI-Agenten und Workflows in Unternehmensprozessen, 500 Unterrichtseinheiten.",
+        "APIs, Datenaufbereitung, Testing, Monitoring und Alerting in der Weiterbildung vertieft."
+      ]
+    },
+    {
+      "start": "2021-01",
+      "end": "2026-07",
+      "organization": "WegscheidEntrenco GmbH",
+      "title": "Support & Technische Dokumentation",
+      "role": "Internationaler Anlagenservice · 24/7-Team",
+      "text": "Betriebsdaten überwacht, technische Störungen eingegrenzt und Maßnahmen im internationalen Service abgestimmt.",
+      "room_bullets": [
+        "Anlagen im 24/7-Team überwacht",
+        "Störungen aus der Ferne analysiert",
+        "Wartung und Reparatur dokumentiert"
+      ],
+      "bullets": [
+        "Betriebsdaten und Leistungsparameter von Blockheizkraftwerken im internationalen 24/7-Team ausgewertet.",
+        "Störungen aus der Ferne analysiert, an der Behebung mitgewirkt und Wartungs- und Reparaturarbeiten dokumentiert.",
+        "Inbetriebnahmen im DACH-Raum vor Ort sowie in Großbritannien, Indien und Japan aus der Ferne unterstützt.",
+        "Wöchentliche Remote-Teammeetings geleitet, das Service-Team Asien eingearbeitet und erfahrene Kolleginnen und Kollegen in Regensburg weitergebildet."
+      ]
+    },
+    {
+      "start": "2019-02",
+      "end": "2020-01",
+      "organization": "Salzgitter Flachstahl GmbH",
+      "title": "Bestandsführung und Materialfluss",
+      "role": "Praxisphase & Bachelorarbeit · Reserveteilwirtschaft",
+      "text": "Warenwirtschaft und Abläufe in der Reserveteilwirtschaft untersucht.",
+      "room_bullets": [
+        "SAP R/3 MM/WM eingesetzt",
+        "Bestände und Prozessketten analysiert"
+      ],
+      "bullets": [
+        "Logistische Daten ausgewertet und Prozessketten modelliert. An Projekten zur Effizienzsteigerung und Kostensenkung mitgewirkt.",
+        "Aus der Ist-Analyse ein Soll-Konzept mit Handlungsempfehlungen als Grundlage für ein Lastenheft entwickelt.",
+        "SAP R/3 MM/WM in Bestandsführung, Materialfluss und Auftragsabwicklung eingesetzt."
+      ]
+    },
+    {
+      "start": "2015-09",
+      "end": "2019-12",
+      "organization": "Ostfalia Hochschule für angewandte Wissenschaften",
+      "title": "B.Sc. Logistik- und Informationsmanagement",
+      "role": "Betriebswirtschaftliche Anwendungssysteme",
+      "text": "Logistische Prozesse und Informationsmanagement.",
+      "room_text": "Bachelorarbeit mit Kolloquium: Note 1,0. BWL-Anwendungssysteme und Ressourcenmanagement: jeweils 2,0.",
+      "bullets": [
+        "Schwerpunkte Ressourcenmanagement und Betriebswirtschaftliche Anwendungssysteme, jeweils Note 2,0.",
+        "Bachelorarbeit mit Kolloquium: Analyse der Warenwirtschaft der Salzgitter Flachstahl GmbH, Note 1,0."
+      ]
+    },
+    {
+      "start": "2014-12",
+      "end": "2018-02",
+      "organization": "LKY Wartungs- und Industrieservice GmbH",
+      "title": "Lagerwirtschaft",
+      "role": "Operative Logistik",
+      "text": "Praktische Logistikerfahrung im Lagerbetrieb.",
+      "room_bullets": [
+        "Wareneingang & Kommissionierung",
+        "Lagerplätze im Team optimiert"
+      ],
+      "bullets": [
+        "Wareneingang geprüft, Aufträge kommissioniert und Lagerplätze im Team optimiert."
+      ]
+    }
+  ],
+  "achievements": [
+    {
+      "title": "Störungen eingegrenzt",
+      "description": "Leistungsparameter aus dem Fernmonitoring ausgewertet und an der nachhaltigen Störungsbehebung mitgewirkt.",
+      "room_text": "Betriebsdaten ausgewertet und Störungen analysiert."
+    },
+    {
+      "title": "Inbetriebnahmen begleitet",
+      "description": "In Deutschland, Österreich und der Schweiz vor Ort sowie in Großbritannien, Indien und Japan aus der Ferne unterstützt.",
+      "room_text": "DACH vor Ort, UK, Indien und Japan remote."
+    },
+    {
+      "title": "Wissen im Service geteilt",
+      "description": "Service-Team Asien eingearbeitet und erfahrene Mitarbeitende in Regensburg zu technischen Abläufen weitergebildet.",
+      "room_text": "Service-Teams in Asien und Regensburg geschult."
+    },
+    {
+      "title": "Verbesserungen abgestimmt",
+      "description": "Wöchentliche Remote-Teammeetings geleitet und technische Verbesserungen mit der technischen Leitung abgestimmt.",
+      "room_text": "Teammeetings geleitet und Maßnahmen abgestimmt."
+    }
+  ],
+  "skills": [
+    {
+      "title": "Fernmonitoring & Fehleranalyse",
+      "title_lines": [
+        "Fernmonitoring &",
+        "Fehleranalyse"
+      ],
+      "items": [
+        "Leistungsparameter auswerten",
+        "Technische Störungen eingrenzen",
+        "Inbetriebnahmen begleiten"
+      ],
+      "room_title": "Anlagenservice",
+      "room_items": [
+        "Fernmonitoring",
+        "Störungsanalyse",
+        "Inbetriebnahmen"
+      ]
+    },
+    {
+      "title": "Dokumentation & Systeme",
+      "title_lines": [
+        "Dokumentation &",
+        "Systeme"
+      ],
+      "items": [
+        "Wartungs- und Reparaturdokumentation",
+        "ERP-Datenpflege",
+        "MS Office"
+      ],
+      "room_title": "Dokumentation & ERP",
+      "room_items": [
+        "Service dokumentieren",
+        "ERP-Datenpflege",
+        "MS Office"
+      ]
+    },
+    {
+      "title": "Servicekommunikation",
+      "title_lines": [
+        "Servicekommunikation"
+      ],
+      "items": [
+        "Englische Fachkommunikation",
+        "Teammeetings leiten",
+        "Einarbeitung und Kundenkontakt"
+      ],
+      "room_title": "Servicekommunikation",
+      "room_items": [
+        "Internationaler Service",
+        "Teammeetings",
+        "Einarbeitung"
+      ]
+    },
+    {
+      "title": "Digitale Workflows",
+      "title_lines": [
+        "Digitale Workflows"
+      ],
+      "items": [
+        "APIs, n8n, JSON und CSV",
+        "Monitoring, Alerting und Fehlerbehandlung aus der Weiterbildung"
+      ],
+      "room_title": "Digitale Workflows",
+      "room_items": [
+        "APIs & Datenformate",
+        "Monitoring & Alerting",
+        "Praxis aus Weiterbildung"
+      ]
+    }
+  ]
+}
